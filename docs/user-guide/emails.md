@@ -14,6 +14,7 @@ In this article:
 * [Email filters](#email-filters)
 * [Email templates](#email-templates)
 * [Manual import](#manual-import)
+* [Daily email summary](#daily-email-summary)
 
 ## IMAP accounts
 
@@ -172,3 +173,37 @@ The are two ways of importing emails:
 * Import EML (as of v8.4).
 
 The ability to import emails requires a user to have access to the Import scope (set in Roles).
+
+## Daily email summary
+
+EspoCRM provides several ways to review a summary of today's incoming and outgoing email correspondence.
+
+### Filtering today's emails in the list view
+
+On the **Emails** list view, you can apply a date filter to show only today's messages:
+
+1. Open the **Emails** tab.
+2. Click the **Search** (filter) panel at the top of the list.
+3. Set the *Date Sent* (or *Date Created*) field filter to **Today**.
+4. Click **Search** to apply the filter.
+
+The list will display all emails received or sent today. You can further narrow the results using additional filter fields such as *From*, *To*, or *Status*.
+
+### Creating a daily email report
+
+Using the [Reports](reports.md) feature (available in the Advanced Pack extension), you can build a reusable **List Report** that shows today's email activity:
+
+1. Go to **Reports** and click **Create Report**.
+2. Choose **Email** as the Entity Type, then click **Create** under *List Report*.
+3. Add the columns you want to see, for example: *Subject*, *From*, *Date Sent*, *Status*, *Parent*.
+4. In the **Filters** section, add a filter on *Date Sent* with the condition set to **Today**.
+5. Save the report.
+
+You can now run this report at any time to get a quick overview of the day's email correspondence. The report can also be added as a **dashlet** on your dashboard for instant access.
+
+### Adding the report to the dashboard
+
+1. Go to your **Home** dashboard.
+2. Click the **⋮** (more options) button and choose **Add Dashlet**.
+3. Select **Reports** and pick the daily email report you created.
+4. The dashlet will display a live summary of today's emails each time you visit the dashboard.
